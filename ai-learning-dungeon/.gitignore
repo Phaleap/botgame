@@ -1,0 +1,4 @@
+echo ".env" > ai-learning-dungeon/.gitignore
+echo "venv/" >> ai-learning-dungeon/.gitignore
+echo "__pycache__/" >> ai-learning-dungeon/.gitignore
+echo "dungeon.db" >> ai-learning-dungeon/.gitignore
